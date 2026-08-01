@@ -30,7 +30,7 @@ function LoginPage() {
     try {
       const data = await loginService(formData);
 
-      login(data.token);
+      login(data.token, data.user);
 
       setMessage("Login Successful!");
 
